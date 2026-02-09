@@ -1,0 +1,76 @@
+/* assessment.css */
+
+/* 1. 全体の背景を「冒険の夜」っぽいグラデーションにする */
+body {
+  background: linear-gradient(135deg, #1a0b2e 0%, #4a148c 100%); /* 深い紫〜黒 */
+  color: #ffffff; /* 文字は白 */
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh; /* 画面の高さいっぱいに広げる */
+}
+
+/* 2. メインの診断エリアを「メッセージウィンドウ」風にする */
+.container {
+  background-color: rgba(0, 0, 0, 0.8); /* 半透明の黒 */
+  border: 3px solid #ffd700; /* 金色の枠線 */
+  border-radius: 15px; /* 角を丸く */
+  padding: 40px;
+  max-width: 600px; /* 横幅を広がりすぎないように */
+  margin-top: 60px; /* 上に少し隙間を空ける */
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3); /* 金色の光る影 */
+  text-align: center; /* 中身を中央寄せ */
+}
+
+/* 3. タイトル（h1）をRPGのロゴっぽく */
+h1 {
+  color: #ffd700; /* 金色 */
+  text-shadow: 2px 2px 0px #000; /* 黒い影をつけて読みやすく */
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* 4. 入力欄のデザイン */
+input[type="text"] {
+  width: 70%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+/* 5. 診断ボタンを「決定」ボタン風に */
+button#assessment {
+  background-color: #dc3545; /* 赤色（魔王城っぽい赤） */
+  color: white;
+  border: 2px solid #ff9999;
+  padding: 10px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s; /* ホワッとするアニメーション用 */
+}
+
+button#assessment:hover {
+  background-color: #ff4d4d; /* カーソルを乗せると明るくなる */
+  transform: scale(1.05); /* 少し大きくなる */
+}
+
+/* 6. ナビゲーションバー（上の帯）を透明にして馴染ませる */
+.navbar {
+  background-color: rgba(0,0,0,0.5) !important; /* !importantでBootstrapを強制上書き */
+  border-bottom: 1px solid #ffd700;
+}
+
+.navbar-brand {
+  color: #ffd700 !important;
+  font-weight: bold;
+}
+
+/* 7. 診断結果エリアの装飾 */
+#result-area {
+  margin-top: 30px;
+  padding: 20px;
+  border-top: 1px dashed #ffd700; /* 点線で区切る */
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
